@@ -1,11 +1,26 @@
 Welcome to the colorado-dow wiki!
+
 Brainstorm and scribble notes....
-Elk Pop - Greens
-Hunters - Oranges
+Palettes: BuGn, BuPu, GnBu, OrRd, PuBu, PuBuGn, PuRd, RdPu, YlGn, YlGnBu, YlOrBr, YlOrRd,
+Blues, Greens, Greys, Oranges, Purples, Reds
+Bu 
+PPPPP
+GGGGG
+OOO
+RRRR
+
+Elk Pop - Blues
+
+Hunters - Reds
+
 Harvest 
-  Total - Reds
-  Bull - Blues
+  Total - Purples
+  Bull - 
   Cow - ? 
   Ratio - ?
-Draw
-Success
+
+Elk / Hunter Ratio -
+
+Hunter Success - Greens
+
+Draw Success - Oranges
